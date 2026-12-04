@@ -6,7 +6,7 @@ Intégration d'une page produit Logitech G à partir d'une maquette Figma.
 
 Maquette réalisée sur Figma, construite avec des variables (couleurs, espacements, typographies) réutilisées dans le code :
 
-https://www.figma.com/design/TkcgPfkjX8HERof0UQisf7/Logitech?node-id=0-1&t=kCXl88kt18KNOe4v-1
+[Consulter la maquette Figma](https://www.figma.com/design/TkcgPfkjX8HERof0UQisf7/Logitech?node-id=0-1&t=kCXl88kt18KNOe4v-1)
 
 ## Technologies
 
